@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row align-items-center">
+    <div class="col-md-6">
+        <h1 class="hero-title">Appointment Booking System</h1>
+        <p class="hero-text mt-3">
+            Book and manage your appointments easily with our secure
+            and user-friendly online system.
+        </p>
+
+        <div class="mt-4">
+            <a href="/login" class="btn btn-primary btn-lg me-2">Login</a>
+            <a href="/Register" class="btn btn-outline-primary btn-lg">Register</a>
+        </div>
+    </div>
+
+    <div class="col-md-6 text-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png"
+             class="img-fluid" style="max-height:300px;">
+    </div>
+</div>
+
+<hr class="my-5">
+
+<h3 class="text-center fw-bold mb-4">Why Choose Our System?</h3>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card card-hover shadow-sm border-0 text-center p-3">
+            <h5 class="fw-bold">Easy Booking</h5>
+            <p class="text-muted">Book appointments in just a few clicks.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card card-hover shadow-sm border-0 text-center p-3">
+            <h5 class="fw-bold">Multiple Services</h5>
+            <p class="text-muted">Hospital, Clinic, Doctor & more.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card card-hover shadow-sm border-0 text-center p-3">
+            <h5 class="fw-bold">Secure Access</h5>
+            <p class="text-muted">Protected login and user data.</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
